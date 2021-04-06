@@ -9,3 +9,7 @@ Configuration:
 ### Installing AD Remote Controls
 * `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
 * `Install-ADDSForest -DomainName final.local`
+* Restart the Machine
+
+### Allow Remote Management
+* `Set-NetFirewallRule -DisplayGroup "Remote Event Log management" -Enabled True`
