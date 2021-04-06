@@ -8,3 +8,5 @@ Configuration:
   * Change BOOTPROTO to static
   * Add the following fields: IPADDR, PREFIX, GATEWAY, DNS1, DNS2 to match your network environment. 
 * Restart the network: `systemctl restart network`
+### Changing Hostname
+* Change the hostname by using `hostnamectl set-hostname dhcp1-final`, `hostnamectl set-hostname dhcp2-final`
