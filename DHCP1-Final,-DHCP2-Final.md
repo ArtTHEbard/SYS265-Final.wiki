@@ -5,5 +5,6 @@ Configuration:
 ### Networking
 * edit /etc/sysconfig/network-scripts/'network adapter'
 * To set to static:
-  * Change BOOTPROTO to none
+  * Change BOOTPROTO to static
   * Add the following fields: IPADDR, PREFIX, GATEWAY, DNS1
+* Restart the network: `systemctl restart network`
