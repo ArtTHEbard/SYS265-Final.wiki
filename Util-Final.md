@@ -5,7 +5,7 @@ Configuration:
 * Use the following commands to add a new sudo user:
   * useradd username
   * passwd username
-  * usermod -aG sudo username
+  * usermod -aG wheel username
 ### Networking
 * edit /etc/sysconfig/network-scripts/'network adapter'
 * To set to static:
