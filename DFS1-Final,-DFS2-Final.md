@@ -7,4 +7,4 @@ Configuration:
 * Using Sconfig, set the Hostname, Static IP address, and Gateway.
 * Restart the machine to apply these changes.
 ### Joining Domain
-* `Add-Computer -DomainName final-Restart`
+* Powershell: `Add-Computer -DomainName final-Restart`
