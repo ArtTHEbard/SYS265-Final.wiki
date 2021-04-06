@@ -13,3 +13,12 @@ Configuration:
 
 ### Adding Management Servers
 * In Windows Server Manager, right-click on "All Servers" and add DC1 and DC2 to the Server List using their Ip Addresses. 
+
+### Configuring Required Features
+* Using Windows Server, Install the following features on MGMT1:
+  * Remote Server Admin Tools
+    * Role Admin Tools
+      * AD DS and AD LDS Tools
+      * DHCP Server Tools
+      * DNS Server Tools
+      * File Services Tools
