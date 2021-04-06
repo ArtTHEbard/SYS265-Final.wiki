@@ -1,3 +1,11 @@
 Configuration:
 * LAN 172.16.1.12, 13
 * Windows Server Core
+
+### Networking
+* Using Sconfig, set the Hostname, Static IP address, and Gateway.
+* Restart the machine to apply these changes.
+
+### Installing AD Remote Controls
+* `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+* `Install-ADDSForest -DomainName final.local`
