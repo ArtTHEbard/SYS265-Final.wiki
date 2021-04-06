@@ -2,6 +2,10 @@ Configuration:
 * LAN: 172.16.1.50
 * Ubuntu 20.04 Cloud Server
 
+### Add new Sudo User
+* Use the following commands to add a new sudo user:
+  * adduser username
+  * usermod -aG sudo username
 ### Networking
 * In order to set a static IP address in Ubuntu, edit the /elc/netplan/CONFIGFILENAME.yaml
 * Add lines to the file to look like this:
