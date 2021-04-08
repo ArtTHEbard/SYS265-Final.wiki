@@ -10,8 +10,11 @@ Configuration:
 ### Joining Domain
 * Once the Domain Forest is configured on DC1, connect to the domain by going to System Information -> Change Workgroup or Domain, and logging into your domain with the DC1 admin credentials.
 
-### Test 1 W1
+### Test 1 
 
 
-### Test 1 W2
+## Expected Results for W1
+
+
+## Expected Results for W2
 
