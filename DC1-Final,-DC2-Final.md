@@ -16,4 +16,5 @@ Configuration:
 
 ### Setting up Redundant ADDS
 * The [configuration](https://thesolving.com/server-room/how-to-add-a-backup-domain-controller-to-an-existing-active-directory-domain/) that we followed to make the Redundant ADDS
-*
+* Install Active Directory Domain Services under the Server Roles section of Roles and Features
+* Make sure the primary DNS server changes were pushed through
