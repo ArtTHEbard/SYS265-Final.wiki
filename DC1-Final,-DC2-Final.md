@@ -14,7 +14,11 @@ Configuration:
 ### Allow Remote Management
 * `Set-NetFirewallRule -DisplayGroup "Remote Event Log management" -Enabled True`
 
-### Setting up Redundant ADDS
+### Installing ADDS
 * The [configuration](https://thesolving.com/server-room/how-to-add-a-backup-domain-controller-to-an-existing-active-directory-domain/) that we followed to make the Redundant ADDS
 * Install Active Directory Domain Services under the Server Roles section of Roles and Features
 * Make sure the primary DNS server changes were pushed through
+
+### Deployment Configuration
+* Directory Services Restore Mode (DSRM) Password: P@$$Word
+* Under Additional Options make sure to replicate from your primary DNS server
