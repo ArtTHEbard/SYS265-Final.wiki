@@ -9,3 +9,9 @@ Configuration:
 * Ensure that DNS servers are set to DC1 and DC2
 ### Joining Domain
 * Once the Domain Forest is configured on DC1, connect to the domain by going to System Information -> Change Workgroup or Domain, and logging into your domain with the DC1 admin credentials.
+
+### Test 1 W1
+
+
+### Test 1 W2
+
