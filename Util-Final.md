@@ -14,3 +14,10 @@ Configuration:
 * Restart the network: `systemctl restart network`
 ### Changing Hostname
 * Change the hostname by using `hostnamectl set-hostname util-final`
+### Add domain
+* `yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python`
+* Update /etc/hosts and /etc/resolv.conf to add AD/DNS servers. 
+  * /etc/hosts: IP ADDRESS   AD SERVERNAME  adserver
+  * /etc/resolv.conf: servername  IPADDRESS
+* Join domain using realmd
+  * `realm join --user=tech adserver.example.com`
