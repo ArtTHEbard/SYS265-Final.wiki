@@ -13,3 +13,7 @@ Configuration:
 
 ### Allow Remote Management
 * `Set-NetFirewallRule -DisplayGroup "Remote Event Log management" -Enabled True`
+
+### Setting up Redundant ADDS
+* The [configuration](https://thesolving.com/server-room/how-to-add-a-backup-domain-controller-to-an-existing-active-directory-domain/) that we followed to make the Redundant ADDS
+*
