@@ -22,10 +22,3 @@ Configuration:
       * DHCP Server Tools
       * DNS Server Tools
       * File Services Tools
-
-### Test 1 
-* 'hostname' to show what box we are testing on
-* 'whoami' to show that we are logged in on our domain users
-* 'nslookup' to show that the redundant AD infrastructure that we set up is working
-
-### Expected Results for MGMT1
