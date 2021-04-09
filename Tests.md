@@ -2,6 +2,8 @@
 > To test if our Redundant AD infastructure is working we ran the following commands in order 'hostname' to show what box we are testing on, 'whoami' to show that we are logged in on our domain users, and 'nslookup' to show that the redundant AD infrastructure that we set up is working
 * Expected Result: W1, W2, and MGMT1 are able to function with one of our DNS servers down
 ![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/test1-1.PNG)
+![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/test1-2.PNG)
+![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/test1-3.PNG)
 ## Test 2
 ## Test 3
 ## Test 4
