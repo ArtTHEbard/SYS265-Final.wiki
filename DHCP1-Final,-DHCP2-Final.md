@@ -11,9 +11,12 @@ Configuration:
 * To set to static:
   * Change BOOTPROTO to static
   * Add the following fields: IPADDR, PREFIX, GATEWAY, DNS1, DNS2 to match your network environment. 
+  * Example: [DHCP Network File](https://github.com/ArtTHEbard/SYS265-Final/blob/main/DHCP/ifcfg-ens192)
 * Restart the network: `systemctl restart network`
 ### Changing Hostname
 * Change the hostname by using `hostnamectl set-hostname dhcp1-final`, `hostnamectl set-hostname dhcp2-final`
 ### Configure DHCP Services
 * Install DHCP on the device: `sudo yum install -y dhcp`
-* 
+* Configure /etc/dhcp/dhcpd.conf to reflect [DHCP Config File](https://github.com/ArtTHEbard/SYS265-Final/blob/main/DHCP/dhcpd.conf)
+* `systemctl start dhcpd`
+* `systemctl enable dhcpd`
