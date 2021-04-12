@@ -14,3 +14,6 @@ Configuration:
 * Restart the network: `systemctl restart network`
 ### Changing Hostname
 * Change the hostname by using `hostnamectl set-hostname dhcp1-final`, `hostnamectl set-hostname dhcp2-final`
+### Configure DHCP Services
+* Install DHCP on the device: `sudo yum install -y dhcp`
+* 
