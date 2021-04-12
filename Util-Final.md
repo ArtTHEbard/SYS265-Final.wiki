@@ -11,6 +11,7 @@ Configuration:
 * To set to static:
   * Change BOOTPROTO to static
   * Add the following fields: IPADDR, PREFIX, GATEWAY, DNS1, DNS2 to match your network environment. 
+  * Example: [Util Network File](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Util/util-network)
 * Restart the network: `systemctl restart network`
 ### Changing Hostname
 * Change the hostname by using `hostnamectl set-hostname util-final`
