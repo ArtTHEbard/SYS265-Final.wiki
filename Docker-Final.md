@@ -51,3 +51,12 @@ Reference this [file.](https://github.com/ArtTHEbard/SYS265/blob/main/Ubuntu/net
 * Create a new folder labeled "gitea" in the home directory. 
 * Compose the following Docker File: [Docker File](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Docker/gitea/docker-compose.yml)
 * Run `docker-compose up -d`
+### Configure Gitea
+* On MGMT01, access Docker-Final through a web browser on port 3000, and select "Register".
+* Use the following configuration to set up Gitea:
+  * Host: db:5432
+  * User: gitea
+  * Password: gitea
+  * Name: gitea
+* Select Install. 
+* Reload the page. If you are disconnected, navigate back to the Gitea client, and hit register again. Create a new user. 
