@@ -14,3 +14,26 @@ Reference this [file.](https://github.com/ArtTHEbard/SYS265/blob/main/Ubuntu/net
 * After this file is configured, use the command `netplan apply`
 ### Changing Hostname
 * Set the hostname by using: `hostnamectl set-hostname docker1-final`
+### Installing and Configuring Docker
+* Use the following commands to install and configure Docker on your machine. 
+  * `sudo apt update`
+  * `sudo apt install apt-transport-https ca-certificates curl software-properties-common`
+
+  * `curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -`
+
+  * `sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"`
+
+  * `sudo apt update`
+
+  * `apt-cache policy docker-ce`
+
+  *  This should be your output form the last command: docker-ce:
+ 
+` Installed: (none)`
+  `Candidate: 5:19.03.9~3-0~ubuntu-focal`
+  `Version table:`
+     `5:19.03.9~3-0~ubuntu-focal 500`
+        `500 https://download.docker.com/linux/ubuntu focal/stable amd64 Packages`
+  * `sudo apt install docker-ce`
+
+  * Check the status of docker `sudo systemctl status docker`
