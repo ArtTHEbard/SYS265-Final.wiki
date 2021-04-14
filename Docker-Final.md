@@ -46,3 +46,8 @@ Reference this [file.](https://github.com/ArtTHEbard/SYS265/blob/main/Ubuntu/net
 * `docker-compose --version`
 
 * This command should show the version number. 
+### Installing Gitea
+* We decided to deploy Gitea to act as a company Wiki. 
+* Create a new folder labeled "gitea" in the home directory. 
+* Compose the following Docker File: [Docker File](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Docker/gitea/docker-compose.yml)
+* Run `docker-compose up -d`
