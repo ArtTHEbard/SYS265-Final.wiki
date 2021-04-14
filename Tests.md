@@ -1,9 +1,9 @@
 ## Test 1 
 > To test if our Redundant AD infrastructure is working we ran the following commands in order 'hostname' to show what box we are testing on, 'whoami' to show that we are logged in on our domain users, and 'nslookup' to show that the redundant AD infrastructure that we set up is working
 * Expected Result: W1, W2, and MGMT1 are able to function with one of our DNS servers down
-![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/test1-1.PNG)
-![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/test1-2.PNG)
-![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/test1-3.PNG)
+![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test1-1.PNG)
+![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test1-2.PNG)
+![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test1-3.PNG)
 ## Test 2
 > To test if our Redundant DHCP works as intended, W1 received an IP from DHCP1, then we turned DHCP1 off (proved by ping), ran the `ipconfig /release` and `ipconfig /renew` commands, and checked to see if DHCP2 was now listed as the DHCP server. 
 * Expected Result: DHCP2 shown as new DHCP server
@@ -17,6 +17,8 @@
 ![Test 5 Expected Results](https://github.com/ArtTHEbard/SYS265-Final/blob/main/test5.PNG)
 ## Test 6
 ## Test 7
+> In order to verify a deployed Docker application, we ran `docker-compose ps` to show active docker applications, and a tab overlay showing Gitea active on the web browser. 
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/docker-test.PNG)
 ## Test 8
 ## Test 9
 ## Test 10
