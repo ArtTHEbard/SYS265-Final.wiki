@@ -14,7 +14,7 @@
 > In order to ensure the completeness of our Domain environment, we used the "Add Server" function on MGMT01 to list domain-bound machines on the network. 
 * Expected Result: DC1, DC2, MGMT1, WS1, WS2, DFS1, DFS2, and Util appear on the Domain Devices list. 
 
-![Test 5 Expected Results](https://github.com/ArtTHEbard/SYS265-Final/blob/main/test5.PNG)
+![Test 5 Expected Results](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test5.PNG)
 ## Test 6
 ## Test 7
 > In order to verify a deployed Docker application, we ran `docker-compose ps` to show active docker applications, and a tab overlay showing Gitea active on the web browser. 
