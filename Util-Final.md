@@ -19,6 +19,11 @@ Configuration:
 * `yum install sssd realmd oddjob oddjob-mkhomedir adcli samba-common samba-common-tools krb5-workstation openldap-clients policycoreutils-python`
 * Update /etc/hosts and /etc/resolv.conf to add AD/DNS servers. 
   * /etc/hosts: IP ADDRESS   AD SERVERNAME  adserver
-  * /etc/resolv.conf: servername  IPADDRESS
+  * /etc/resolv.conf: servername IPADDRESS
 * Join domain using realmd
   * `realm join --user=tech adserver.example.com`
+### Adding a AD Group to Sudoers
+* In the `/etc/sudoers` file, add the following lines:
+  * `final\\linux-admin     ALL=(ALL) ALL`
+  * Save the file and exit. 
+  * You should now be able to log in as "final\user" and elevate to sudo. 
