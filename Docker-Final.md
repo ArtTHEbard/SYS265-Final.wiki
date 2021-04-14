@@ -37,3 +37,12 @@ Reference this [file.](https://github.com/ArtTHEbard/SYS265/blob/main/Ubuntu/net
   * `sudo apt install docker-ce`
 
   * Check the status of docker `sudo systemctl status docker`
+### Install Docker Compose
+* Use these commands to install Docker Compose
+* `sudo curl -L "https://github.com/docker/compose/releases/download/1.27.4/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+
+* `sudo chmod +x /usr/local/bin/docker-compose`
+
+* `docker-compose --version`
+
+* This command should show the version number. 
