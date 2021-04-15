@@ -14,7 +14,7 @@ Reference this [file.](https://github.com/ArtTHEbard/SYS265/blob/main/Ubuntu/net
 
 * After this file is configured, use the command `netplan apply`
 ### Changing Hostname
-* Set the hostname by using: `hostnamectl set-hostname mgmt2-final`
+* Set the hostname by using: `hostnamectl set-hostname mgmt2-final
 
 ### Installing Ansible
-* 'sudo apt install ansible sshpass python3-paramiko'
+* `sudo apt install ansible sshpass python3-paramiko`
