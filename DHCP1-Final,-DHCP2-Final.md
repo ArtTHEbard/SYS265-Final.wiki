@@ -15,6 +15,10 @@ Configuration:
 * Restart the network: `systemctl restart network`
 ### Changing Hostname
 * Change the hostname by using `hostnamectl set-hostname dhcp1-final`, `hostnamectl set-hostname dhcp2-final`
+### Deployer User
+* Create a deployer user to control Ansible and the nodes.
+* `adduser deployer`
+* Edit the /etc/sudoers file and add: `deployer ALL=(ALL) NOPASSWD: ALL`
 ### Configure DHCP Services
 * Install DHCP on the device: `sudo yum install -y dhcp`
 * Configure /etc/dhcp/dhcpd.conf to reflect [DHCP Config File](https://github.com/ArtTHEbard/SYS265-Final/blob/main/DHCP/dhcpd.conf)
