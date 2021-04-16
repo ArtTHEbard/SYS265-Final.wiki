@@ -14,3 +14,7 @@ Configuration:
 * Set the Domain to "final"
 * Configure the DNS servers to be Primary: 172.16.1.12 Secondary: 172.16.1.13
 * Ensure that Static IP and Gateway Information is adjusted to match the current project. 
+### Deployer User
+* Create a deployer user to control Ansible and the nodes.
+* `adduser deployer`
+* Edit the /etc/sudoers file and add: `deployer ALL=(ALL) NOPASSWD: ALL`
