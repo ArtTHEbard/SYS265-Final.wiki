@@ -21,10 +21,14 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * `sudo apt-add-repository ppa:ansible/ansible`
 * `sudo apt update`
 * `sudo apt install ansible`
+### Setting Up the Inventory File
+* `sudo nano /etc/ansible/hosts`
 ### Deployer User
 * Create a deployer user to control Ansible and the nodes.
 * `adduser deployer`
 * Edit the /etc/sudoers file and add: `deployer ALL=(ALL) NOPASSWD: ALL`
+
+### Setting Up Passwordless Login
 * Create a new keypair for Deployer: `ssh-keygen -t rsa -C "final"`
-### Setting Up the Inventory File
-* `sudo nano /etc/ansible/hosts`
+* Ensure that SSH-Agent is running: `eval $(ssh-agent)`
+* Copy the SSH public key to the other Ansible nodes: `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@node`
