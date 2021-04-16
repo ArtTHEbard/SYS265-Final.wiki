@@ -17,4 +17,7 @@ Reference this [file.](https://github.com/ArtTHEbard/SYS265/blob/main/Ubuntu/net
 * Set the hostname by using: `hostnamectl set-hostname mgmt2-final
 
 ### Installing Ansible
-* `sudo apt install ansible sshpass python3-paramiko`
+Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-install-and-configure-ansible-on-ubuntu-18-04)
+* `sudo apt-add-repository ppa:ansible/ansible`
+* `sudo apt update`
+* `sudo apt install ansible`
