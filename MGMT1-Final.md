@@ -7,6 +7,10 @@ Configuration:
 
 ### Change the Hostname
 * In Powershell: `rename-computer mgmt01-final`
+### Set Powershell as main Shell for Ansible
+`Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
+
+`New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
 
 ### Join Domain
 * Once the Domain Forest is configured on DC1, connect to the domain by going to System Information -> Change Workgroup or Domain, and logging into your domain with the DC1 admin credentials. 
