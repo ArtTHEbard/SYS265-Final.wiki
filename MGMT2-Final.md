@@ -31,4 +31,5 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 ### Setting Up Passwordless Login
 * Create a new keypair for Deployer: `ssh-keygen -t rsa -C "final"`
 * Ensure that SSH-Agent is running: `eval $(ssh-agent)`
+* `ssh-add -t 14400`
 * Copy the SSH public key to the other Ansible nodes: `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@node`
