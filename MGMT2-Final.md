@@ -25,5 +25,6 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * Create a deployer user to control Ansible and the nodes.
 * `adduser deployer`
 * Edit the /etc/sudoers file and add: `deployer ALL=(ALL) NOPASSWD: ALL`
+* Create a new keypair for Deployer: `ssh-keygen -t rsa -C "final"`
 ### Setting Up the Inventory File
 * `sudo nano /etc/ansible/hosts`
