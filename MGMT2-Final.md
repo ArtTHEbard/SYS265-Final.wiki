@@ -21,6 +21,8 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * `sudo apt-add-repository ppa:ansible/ansible`
 * `sudo apt update`
 * `sudo apt install ansible`
-
+### Deployer User
+* Created a deployer user to control Ansible and the nodes.
+* `adduser deployer`
 ### Setting Up the Inventory File
 * `sudo nano /etc/ansible/hosts`
