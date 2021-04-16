@@ -27,3 +27,7 @@ Configuration:
   * `final\\linux-admin     ALL=(ALL) ALL`
   * Save the file and exit. 
   * You should now be able to log in as "final\user" and elevate to sudo. 
+### Deployer User
+* Create a deployer user to control Ansible and the nodes.
+* `adduser deployer`
+* Edit the /etc/sudoers file and add: `deployer ALL=(ALL) NOPASSWD: ALL`
