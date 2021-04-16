@@ -14,6 +14,10 @@ Reference this [file.](https://github.com/ArtTHEbard/SYS265/blob/main/Ubuntu/net
 * After this file is configured, use the command `netplan apply`
 ### Changing Hostname
 * Set the hostname by using: `hostnamectl set-hostname docker1-final`
+### Deployer User
+* Create a deployer user to control Ansible and the nodes.
+* `adduser deployer`
+* Edit the /etc/sudoers file and add: `deployer ALL=(ALL) NOPASSWD: ALL`
 ### Installing and Configuring Docker
 * Use the following commands to install and configure Docker on your machine. 
   * `sudo apt update`
