@@ -5,6 +5,11 @@ Configuration:
 ### Networking
 * Using Sconfig, set the Hostname, Static IP address, and Gateway.
 * Restart the machine to apply these changes.
+### Install SSH
+*`Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+*`Start-Service sshd`
+*`Set-Service -Name sshd -StartupType 'Automatic'`
+
 
 ### Installing AD Remote Controls
 * `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
