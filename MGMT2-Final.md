@@ -22,7 +22,9 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * `sudo apt update`
 * `sudo apt install ansible`
 ### Setting Up the Inventory File
-* `sudo nano /etc/ansible/hosts`
+* `sudo nano inventory.txt`
+* For the Windows machines: `ansible_connection=ssh`
+  * ansible_shell_type=powershell
 ### Deployer User
 * Create a deployer user to control Ansible and the nodes.
 * `adduser deployer`
