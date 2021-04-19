@@ -7,9 +7,10 @@
 ## Test 2
 > To test if our Redundant DHCP works as intended, W1 received an IP from DHCP1, then we turned DHCP1 off (proved by ping), ran the `ipconfig /release` and `ipconfig /renew` commands, and checked to see if DHCP2 was now listed as the DHCP server. 
 * Expected Result: DHCP2 shown as new DHCP server
-![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/test2.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test2.PNG)
 ## Test 3
 > To test that ansible is running correctly we ran ansible ping commands to test if all nodes were successfully communicating with the ansible controller.
+* Expected Result: Green Pong replies from all nodes.
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-1.PNG)
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-2.PNG)
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-3.PNG)
