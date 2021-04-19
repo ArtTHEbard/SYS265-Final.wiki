@@ -11,7 +11,8 @@
 ## Test 3
 > To test that ansible is running correctly we ran ansible ping commands to test if all nodes were successfully communicating with the ansible controller.
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-1.PNG)
-![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-1.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-2.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-3.PNG)
 ## Test 4
 ## Test 5
 > In order to ensure the completeness of our Domain environment, we used the "Add Server" function on MGMT01 to list domain-bound machines on the network. 
