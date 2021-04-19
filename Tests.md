@@ -32,9 +32,13 @@
 ## Test 9
 ## Test 10
 ## Test 11
+> To test the effectiveness of Ansible in installing Apt packages, we referenced the Ansible command output, and verified that the package (telnet) had been installed on Docker.
+* Expected result: No error in Ansible output and Telnet exists on Docker-Final.
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test11-1.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test11-2.PNG)
 ## Test 12
 > To test the effectiveness of Ansible in installing Yum packages, we referenced the Ansible command output, and verified that the package (telnet) had been installed on Util. 
-* Expected result: No error in Ansible output and Telnet exists on Util. 
+* Expected result: No error in Ansible output and Telnet exists on Util-Final. 
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test12-1.PNG)
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test12-2.PNG)
 ## Test 13
