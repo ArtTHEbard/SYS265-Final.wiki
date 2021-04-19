@@ -40,3 +40,5 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * Windows: `ansible windows -i inventory.txt -m win_ping -u sjohnson@final.local --ask-pass`
 * Linux: `ansible linux -m ping -i inventory.txt`
 * Firewall: `ansible firewall -i inventory.txt -m ping`
+### Installing Packages With Ansible
+### Creating Users with Ansible
