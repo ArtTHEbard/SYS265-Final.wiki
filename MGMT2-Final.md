@@ -42,4 +42,5 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * Firewall: `ansible firewall -i inventory.txt -m ping`
 ### Installing Packages With Ansible
 * For yum (CentOS), we create an Ansible Playbook similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/yum-playbook.yml). Run with `ansible-playbook -i inventory.txt playbook.yml`
+* For apt (Ubuntu), we create an Ansible Playbook similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/apt-playbook.yml). Run with `ansible-playbook -i inventory.txt playbook.yml`
 ### Creating Users with Ansible
