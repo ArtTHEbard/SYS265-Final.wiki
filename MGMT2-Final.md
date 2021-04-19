@@ -35,3 +35,8 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * Ensure that SSH-Agent is running: `eval $(ssh-agent)`
 * `ssh-add -t 14400`
 * Copy the SSH public key to the other Ansible nodes: `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@node`
+
+### Checking Nodes Through Ansible
+* Windows: `ansible windows -i inventory.txt -m win_ping -u sjohnson@final.local --ask-pass`
+* Linux: `ansible linux -m ping -i inventory.txt`
+* Firewall: `ansible firewall -i inventory.txt -m ping`
