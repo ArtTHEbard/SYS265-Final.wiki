@@ -33,8 +33,18 @@ Configuration:
 ### Configuring GPOs
 > User Profile GPOs
 * In AD/DS, create a new OU for the affected users. 
-* In the GPO Manager, Create a New GPO called User Profiles
+* In the GPO Manager, Create a New GPO called User Profiles under the OU you created. 
   * Navigate to the Folder Redirection Rule under User Config > Policies > Windows Settings > Folder Redirection. 
   * Configure the GPO rule to redirect the User Profile Folders to the DFS share creates on DFS1 (see DFS1 page for guide). 
-  * Save, and drag the GPO into the Domain Users folder in the GPO Manager. Right click on it and select "Enforce".
+  * Save, Right-click on the GPo, and select "Enforce"
   * On each workstation, run the command `gpupdate /force` to enforce the GPO
+  * You should now see the user profiles populating on DFS1 and DFS2 and syncing across the two Workstations. 
+> Wallpaper GPO
+* In AD/DS, create a new OU for the affected workstations. 
+* In the GPO Manager, Create a New GPO called Wallpaper under the OU you created. 
+  * Navigate to the Desktop Wallpaper rule under User Config > Policies > Administrative Templates > Desktop > Desktop > Desktop Wallpaper. 
+  * Choose an image for the wallpaper, and host it on DFS1. 
+  * Right click, then select edit.  Select Enabled from the new Window, and in the Wallpaper Name field, list the path to the image you wish to use. 
+  * Save, Right-click on the GPo, and select "Enforce"
+  * On each workstation, run the command `gpupdate /force` to enforce the GPO
+  * The wallpaper should now be reflected across the machines in your OU. 
