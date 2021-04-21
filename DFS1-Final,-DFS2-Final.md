@@ -19,6 +19,8 @@ Configuration:
 ### Create DFS File Shares
 > Install the "File Server" and "DFS Replication" Windows Server Role. 
 * In the Computer Management window, under the Shared Folders menu, select the Shares folder to create new shares. 
+### Create Network Shares
+* Using Computer Management, under Shared Folders, create a new network share on both machines for user desktops. 
 ### Create Namespace
 * In the DFS Manager, Create a new namespace, using the controller box as the Namespace server. 
 * Configure permissions how you need in your environment. 
