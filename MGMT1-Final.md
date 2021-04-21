@@ -26,3 +26,6 @@ Configuration:
       * DHCP Server Tools
       * DNS Server Tools
       * File Services Tools
+  * DFS Management Tools
+  * DFS Namespaces
+  * DFS Replication
