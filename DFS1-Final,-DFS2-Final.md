@@ -16,3 +16,7 @@ Configuration:
 `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
 
 `New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
+### Create DFS File Shares
+> Using Windows Server to manage Server Cores, Install the **FILE SERVER** Role on the box. 
+* In the Computer Management window, under the Shared Folders menu, select the Shares folder to create new shares. 
+* Add the DFS Management Tool feature, the DFS Namespace and Replication to the Management machine. 
