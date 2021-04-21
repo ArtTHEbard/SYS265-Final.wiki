@@ -29,3 +29,4 @@ Configuration:
   * DFS Management Tools
   * DFS Namespaces
   * DFS Replication
+  * GPO Manager
