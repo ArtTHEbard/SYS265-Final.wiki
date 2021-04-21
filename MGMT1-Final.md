@@ -48,3 +48,8 @@ Configuration:
   * Save, Right-click on the GPo, and select "Enforce"
   * On each workstation, run the command `gpupdate /force` to enforce the GPO
   * The wallpaper should now be reflected across the machines in your OU. 
+> RDP GPO
+* In the GPO Manager, Create a New GPO called RDP under the OU you created.
+  * Use the RDP rule under Computer Configuration >> Administrative Templates >> Windows Components >> Remote Desktop Services >> Remote Desktop Session Host >> Connections and select Allow Users to connect remotely using Remote Desktop Services. 
+  * Select Enable. Apply and Save. 
+  * In the GPO OU menu, select the RDP GPO and select Enforce. 
