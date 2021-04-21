@@ -30,3 +30,11 @@ Configuration:
   * DFS Namespaces
   * DFS Replication
   * GPO Manager
+### Configuring GPOs
+> User Profile GPOs
+* In AD/DS, create a new OU for the affected users. 
+* In the GPO Manager, Create a New GPO called User Profiles
+  * Navigate to the Folder Redirection Rule under User Config > Policies > Windows Settings > Folder Redirection. 
+  * Configure the GPO rule to redirect the User Profile Folders to the DFS share creates on DFS1 (see DFS1 page for guide). 
+  * Save, and drag the GPO into the Domain Users folder in the GPO Manager. Right click on it and select "Enforce".
+  * On each workstation, run the command `gpupdate /force` to enforce the GPO
