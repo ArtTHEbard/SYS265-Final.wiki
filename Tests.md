@@ -39,6 +39,8 @@
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test9-2.PNG)
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test9-3.PNG)
 ## Test 10
+> In order to test our DFS Group Policy, we verified that the DFS Namespace and Share were created, that the data existed on DFS1, and that it was replicated to DFS2. 
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test10.PNG)
 ## Test 11
 > To test the effectiveness of Ansible in installing Apt packages, we referenced the Ansible command output, and verified that the package (telnet) had been installed on Docker.
 * Expected result: No error in Ansible output and Telnet exists on Docker-Final.
