@@ -29,7 +29,15 @@
 > In order to verify a deployed Docker application, we ran `docker-compose ps` to show active docker applications, and a tab overlay showing Gitea active on the web browser. 
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/docker-test.PNG)
 ## Test 8
+> In order to test whether our RDP GPO went into effect, we attempted to RDP between the two workstations. 
+* Expected Results: RDP functions between WS1 and WS2. 
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test8-1.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test8-2.PNG)
 ## Test 9
+> In order to test our wallpaper GPO, I used rsop.msc to ensure that the GPO was deployed, and observed to see whether or not the wallpaper deployed. 
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test9-1.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test9-2.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test9-3.PNG)
 ## Test 10
 ## Test 11
 > To test the effectiveness of Ansible in installing Apt packages, we referenced the Ansible command output, and verified that the package (telnet) had been installed on Docker.
