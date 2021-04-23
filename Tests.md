@@ -22,11 +22,14 @@
 ![Test 5 Expected Results](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test5.PNG)
 ## Test 6
 > In order to test that the sudoers file included the windows AD group, we created a linux-admin group and tested elevating to sudo. 
+* Expected Result: Elevation to sudo by linux-admin domain user possible. 
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test6-2.PNG)
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test6-1.PNG)
 
 ## Test 7
 > In order to verify a deployed Docker application, we ran `docker-compose ps` to show active docker applications, and a tab overlay showing Gitea active on the web browser. 
+* Expected Result: Running Gitea instance shows up in docker-compose ps
+
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/docker-test.PNG)
 ## Test 8
 > In order to test whether our RDP GPO went into effect, we attempted to RDP between the two workstations. 
