@@ -1,7 +1,10 @@
 # SYS265 Final Project
-**Group 4***
+**Group 4**
+
 Sam Johnson
+
 Ethan Deane
+
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/isle-of-dogs-waves-the-great-wave-off-kanagawa-wallpaper-preview.jpg)
 ## Network Systems:
 |VM Name| LAN IP| Description|
