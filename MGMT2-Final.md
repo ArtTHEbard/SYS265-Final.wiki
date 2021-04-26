@@ -40,7 +40,11 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * Windows: `ansible windows -i inventory.txt -m win_ping -u sjohnson@final.local --ask-pass`
 * Linux: `ansible linux -m ping -i inventory.txt`
 * Firewall: `ansible firewall -i inventory.txt -m ping`
+
 ### Installing Packages With Ansible
 * For yum (CentOS), we create an Ansible Playbook similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/yum-playbook.yml). Run with `ansible-playbook -i inventory.txt playbook.yml`
 * For apt (Ubuntu), we create an Ansible Playbook similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/apt-playbook.yml). Run with `ansible-playbook -i inventory.txt playbook.yml`
+
 ### Creating Users with Ansible
+* Start by installing `ansible-galaxy collection install community.windows`
+* 
