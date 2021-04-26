@@ -72,3 +72,5 @@
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test12-2.PNG)
 # Test 13
 # Test 14
+> To test if our playbook created a new domain user on Windows, we ensured that the playbook ran without error, and that the user was created. 
+![](test14-1.PNG)
