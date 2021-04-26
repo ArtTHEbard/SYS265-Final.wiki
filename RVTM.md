@@ -73,5 +73,6 @@
 # Test 13
 # Test 14
 > To test if our playbook created a new domain user on Windows, we ensured that the playbook ran without error, and that the user was created. 
+* Expected Results: No error in Ansible and user created. 
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/test14-1.PNG)
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test14-2%20.PNG)
