@@ -13,7 +13,7 @@
 |11| Use Ansible to install an apt-package |[11](https://github.com/ArtTHEbard/SYS265-Final/wiki/RVTM#test-11)|
 |12| Use Ansible to install a yum package. |[12](https://github.com/ArtTHEbard/SYS265-Final/wiki/RVTM#test-12)|
 |13| Use Ansible to add a new Linux local user can be an SSH user or one with a password. ||
-|14| Use Ansible to add a new Windows domain user. ||
+|14| Use Ansible to add a new Windows domain user. |[14](https://github.com/ArtTHEbard/SYS265-Final/wiki/RVTM#test-14)|
 
 # Test 1 
 > To test if our Redundant AD infrastructure is working we ran the following commands in order 'hostname' to show what box we are testing on, 'whoami' to show that we are logged in on our domain users, and 'nslookup' to show that the redundant AD infrastructure that we set up is working
