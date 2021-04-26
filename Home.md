@@ -23,5 +23,3 @@
 
 ## Requirements and Tests
 * [[RVTM]]
-* [[Tests]]
-* [[Tests-2]]
