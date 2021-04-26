@@ -15,3 +15,33 @@
 |13| Use Ansible to add a new Linux local user can be an SSH user or one with a password. ||
 |14| Use Ansible to add a new Windows domain user. ||
 
+# Test 1 
+> To test if our Redundant AD infrastructure is working we ran the following commands in order 'hostname' to show what box we are testing on, 'whoami' to show that we are logged in on our domain users, and 'nslookup' to show that the redundant AD infrastructure that we set up is working
+* Expected Result: W1, W2, and MGMT1 are able to function with one of our DNS servers down
+![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test1-1.PNG)
+![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test1-2.PNG)
+![Can still access AD and DNS from a domain account with DC1 down](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test1-3.PNG)
+# Test 2
+> To test if our Redundant DHCP works as intended, W1 received an IP from DHCP1, then we turned DHCP1 off (proved by ping), ran the `ipconfig /release` and `ipconfig /renew` commands, and checked to see if DHCP2 was now listed as the DHCP server. 
+* Expected Result: DHCP2 shown as new DHCP server
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test2.PNG)
+# Test 3
+> To test that ansible is running correctly we ran ansible ping commands to test if all nodes were successfully communicating with the ansible controller.
+* Expected Result: Green Pong replies from all nodes.
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-1.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-2.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-3.PNG)
+# Test 4
+# Test 5
+> In order to ensure the completeness of our Domain environment, we used the "Add Server" function on MGMT01 to list domain-bound machines on the network. 
+* Expected Result: DC1, DC2, MGMT1, WS1, WS2, DFS1, DFS2, and Util appear on the Domain Devices list. 
+![Test 5 Expected Results](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test5.PNG)
+# Test 6
+> In order to test that the sudoers file included the windows AD group, we created a linux-admin group and tested elevating to sudo. 
+* Expected Result: Elevation to sudo by linux-admin domain user possible. 
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test6-2.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test6-1.PNG)
+# Test 7
+> In order to verify a deployed Docker application, we ran `docker-compose ps` to show active docker applications, and a tab overlay showing Gitea active on the web browser. 
+* Expected Result: Running Gitea instance shows up in docker-compose ps
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/docker-test.PNG)
