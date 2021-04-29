@@ -38,8 +38,9 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 
 ### Deploying an application with Ansible.
 * We decided to deploy Vim
-* Write a playbook similar to this.
-* Deploy the ansible application with ``
+* Write a playbook similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/vim-playbook.yml).
+* Deploy the ansible application with `ansible-playbook -i inventory.txt vim-playbook.yml`
+
 ### Checking Nodes Through Ansible
 * Windows: `ansible windows -i inventory.txt -m win_ping -u sjohnson@final.local --ask-pass`
 * Linux: `ansible linux -m ping -i inventory.txt`
@@ -52,6 +53,3 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 ### Creating Users with Ansible
 * Windows: Create a playbook that looks similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/domain-playbook.yml). Run With `ansible-playbook windows -i inventory.txt domain-playbook.yml -u sjohnson@final.local --ask-pass`
 * Linux: Create a playbook that looks similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/linuxuser-playbook.yaml). Run with command `ansible-playbook -i inventory.txt linuxuser.yml`
-
-### Deploying an Application
-* To deploy vim through ansible we used [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/vim-playbook.yml). Run with `ansible-playbook -i inventory.txt vim-playbook.yml`
