@@ -46,5 +46,5 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * For apt (Ubuntu), we create an Ansible Playbook similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/apt-playbook.yml). Run with `ansible-playbook -i inventory.txt playbook.yml`
 
 ### Creating Users with Ansible
-* Create a playbook that looks similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/domain-playbook.yml). Run With `ansible windows -i inventory.txt domain-playbook.yml -u sjohnson@final.local --ask-pass`
-*
+* Windows: Create a playbook that looks similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/domain-playbook.yml). Run With `ansible-playbook windows -i inventory.txt domain-playbook.yml -u sjohnson@final.local --ask-pass`
+* Linux: Create a playbook that looks similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/linuxuser-playbook.yaml). Run with command `ansible-playbook -i inventory.txt linuxuser.yml`
