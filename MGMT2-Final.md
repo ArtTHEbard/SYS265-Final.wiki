@@ -54,4 +54,4 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * Linux: Create a playbook that looks similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/linuxuser-playbook.yaml). Run with command `ansible-playbook -i inventory.txt linuxuser.yml`
 
 ### Deploying an Application
-* To deploy vim through ansible we used [[this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/vim-playbook.yml). Run with `ansible-playbook -i inventory.txt playbook.yml`
+* To deploy vim through ansible we used [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/vim-playbook.yml). Run with `ansible-playbook -i inventory.txt playbook.yml`
