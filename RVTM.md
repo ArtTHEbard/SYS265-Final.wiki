@@ -32,6 +32,9 @@
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-2.PNG)
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test3-3.PNG)
 # Test 4
+> To test whether the application (Vim) was deployed by Ansible, we ensured that Ansible ran without error, and that Vim existed on Util. 
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test4-1.PNG)
+![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test4-2.PNG)
 # Test 5
 > In order to ensure the completeness of our Domain environment, we used the "Add Server" function on MGMT01 to list domain-bound machines on the network. 
 * Expected Result: DC1, DC2, MGMT1, WS1, WS2, DFS1, DFS2, and Util appear on the Domain Devices list. 
