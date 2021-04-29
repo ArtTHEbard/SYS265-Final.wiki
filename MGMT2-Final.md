@@ -36,6 +36,10 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 * `ssh-add -t 14400`
 * Copy the SSH public key to the other Ansible nodes: `ssh-copy-id -i ~/.ssh/id_rsa.pub deployer@node`
 
+### Deploying an application with Ansible.
+* We decided to deploy Vim
+* Write a playbook similar to this.
+* Deploy the ansible application with ``
 ### Checking Nodes Through Ansible
 * Windows: `ansible windows -i inventory.txt -m win_ping -u sjohnson@final.local --ask-pass`
 * Linux: `ansible linux -m ping -i inventory.txt`
