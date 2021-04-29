@@ -12,7 +12,7 @@
 |10| Create a Domain group policy that moves W1 and W2 user profiles and home directories to a DFS share. |[10](https://github.com/ArtTHEbard/SYS265-Final/wiki/RVTM#test-10)|
 |11| Use Ansible to install an apt-package |[11](https://github.com/ArtTHEbard/SYS265-Final/wiki/RVTM#test-11)|
 |12| Use Ansible to install a yum package. |[12](https://github.com/ArtTHEbard/SYS265-Final/wiki/RVTM#test-12)|
-|13| Use Ansible to add a new Linux local user can be an SSH user or one with a password. ||
+|13| Use Ansible to add a new Linux local user can be an SSH user or one with a password. |https://github.com/ArtTHEbard/SYS265-Final/wiki/RVTM#test-13|
 |14| Use Ansible to add a new Windows domain user. |[14](https://github.com/ArtTHEbard/SYS265-Final/wiki/RVTM#test-14)|
 
 # Test 1 
