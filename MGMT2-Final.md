@@ -52,3 +52,6 @@ Credit: [Digital Ocean](https://www.digitalocean.com/community/tutorials/how-to-
 ### Creating Users with Ansible
 * Windows: Create a playbook that looks similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/domain-playbook.yml). Run With `ansible-playbook windows -i inventory.txt domain-playbook.yml -u sjohnson@final.local --ask-pass`
 * Linux: Create a playbook that looks similar to [this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/linuxuser-playbook.yaml). Run with command `ansible-playbook -i inventory.txt linuxuser.yml`
+
+### Deploying an Application
+* To deploy vim through ansible we used [[this file. ](https://github.com/ArtTHEbard/SYS265-Final/blob/main/Ansible/vim-playbook.yml). Run with `ansible-playbook -i inventory.txt playbook.yml'
