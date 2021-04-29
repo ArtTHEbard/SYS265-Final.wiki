@@ -71,10 +71,7 @@
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test12-1.PNG)
 ![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test12-2.PNG)
 # Test 13
-> To test if our playbook created a new Linux user, we ensured that the playbook ran without error, and that the user was created. 
-* Expected Results: No error in Ansible and user created.
-![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test13-1.PNG)
-![](https://github.com/ArtTHEbard/SYS265-Final/blob/main/tests/test%2013-2.PNG)
+![] (https://github.com/ArtTHEbard/SYS265-Final/wiki/RVTM#test-13)
 # Test 14
 > To test if our playbook created a new domain user on Windows, we ensured that the playbook ran without error, and that the user was created. 
 * Expected Results: No error in Ansible and user created. 
